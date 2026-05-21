@@ -1,0 +1,71 @@
+.textarea {
+  border-radius: 16px;
+  padding: 6px 0px 6px 10px;
+  width: 350px;
+  height: 100px;
+  min-width: 100px;
+  border-color: rgb(204, 204, 204);
+  border-width: 1px;
+  font-size: 16px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.textarea-name {
+  position: absolute;
+  top: -28px;
+  left: 18px;
+  background-color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.textarea-main-container {
+  position: relative;
+}
+
+.add-expense-form-main-Container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background: #969696c4;
+  position: relative;
+}
+.add-expense-form-center-Container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px;
+  border: 1px solid black;
+  border-radius: 20px;
+  gap: 20px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+  background: white;
+}
+
+.Expense_add-button {
+  border-radius: 20px;
+  padding: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+  width: 360px;
+  height: 40px;
+  background-color: black;
+  font-size: 16px;
+  color: white;
+}
+
+.Expense_add-button:hover {
+  transform: scale(1.05);
+}
+
+.closeButton {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  cursor: pointer;
+}

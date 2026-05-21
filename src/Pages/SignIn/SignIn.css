@@ -1,0 +1,90 @@
+.signIn-main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+.SignIn-head {
+  font-size: 50px;
+}
+.signIn-center-container {
+  display: flex;
+  gap: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+.singIn-left-part {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  padding-left: 40px;
+}
+.signIn-form {
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+  background-color: rgb(255, 255, 255);
+}
+
+.SignIn-image {
+  position: relative;
+  max-width: 700px;
+  height: 600px;
+  border-top-right-radius: 19px;
+  border-bottom-right-radius: 19px;
+}
+
+.SignInbutton {
+  border-radius: 20px;
+  padding: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+  width: 360px;
+  height: 40px;
+  background-color: black;
+  font-size: 16px;
+  color: white;
+}
+
+.SignInbutton:hover {
+  transform: scale(1.05);
+}
+
+.seperate_part {
+  position: absolute;
+  z-index: 99;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.seperate_part p {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.page_Change_Button {
+  border-radius: 20px;
+  padding-inline: 30px;
+  padding-block: 10px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+  background-color: rgb(255, 255, 255);
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+}
+
+.page_Change_Button:hover {
+  transform: scale(1.05);
+}

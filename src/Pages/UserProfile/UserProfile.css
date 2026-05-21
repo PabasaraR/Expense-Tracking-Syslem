@@ -1,0 +1,175 @@
+.User-Profile-Main-Container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.User-Profile-Center-Container {
+  display: flex;
+  gap: 100px;
+}
+.User-Profile-Left-Part {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgb(255, 255, 255);
+  padding: 30px;
+  border-top-left-radius: 240px;
+  border-top-right-radius: 240px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  box-shadow: inset 0px 4px 8px rgba(255, 255, 255, 0.9);
+}
+
+.User-Profile-Right-Part {
+  margin-top: 40px;
+}
+
+.ProfilImage {
+  width: 190px;
+  border-radius: 100%;
+}
+
+.displayFlex {
+  display: flex;
+  align-items: center;
+  color: white;
+}
+.aaa {
+  position: absolute;
+  top: 0;
+}
+
+.User_Profile_Button {
+  border-radius: 20px;
+  padding: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+  width: 360px;
+  height: 40px;
+  background-color: black;
+  font-size: 16px;
+  color: white;
+}
+
+.User_Profile_Button:hover {
+  transform: scale(1.05);
+}
+.user_Profil_Table_Header {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 10px;
+  background-color: black;
+  color: white;
+}
+
+.user_Profil_Table_Header_1 {
+  width: 150px;
+  padding-left: 10px;
+}
+
+.user_Profil_Table_Header_2 {
+  width: 250px;
+  padding-left: 10px;
+}
+.header_part {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  height: 40px;
+  width: 100vmax;
+  font-size: 40px;
+  font-weight: 900;
+  font-style: oblique;
+  color: white;
+  background-color: black;
+  padding: 15px;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 2em;
+  background: #212121;
+  color: #fff;
+  text-transform: uppercase;
+  gap: 30px;
+}
+
+.text-shadow h1 {
+  font-size: 2.5em;
+  text-decoration: underline;
+  @media (max-width: 768px) {
+    font-size: 1.3em;
+  }
+}
+
+.text-shadow {
+  font-style: italic;
+  text-transform: uppercase;
+  color: white;
+  -webkit-text-stroke: #fff;
+  -webkit-text-stroke-width: 1px;
+  transition: all 0.5s ease-in-out;
+  text-align: center;
+  letter-spacing: 0.2em;
+  animation: flicker 0.5s ease-in-out infinite alternate;
+
+  &:hover {
+    color: #fff;
+  }
+}
+
+.tags small {
+  @media (max-width: 768px) {
+    font-size: 0.5em;
+  }
+}
+
+@keyframes flicker {
+  0% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.bgImage {
+  position: absolute;
+  z-index: -99;
+  width: 100vw;
+  height: 100vh;
+  filter: brightness(0.3);
+}
+
+.buttonPart {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.scrollable-box {
+  height: 600px;
+  overflow-y: auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.amountPart {
+  display: flex;
+  color: white;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}

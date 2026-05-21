@@ -1,0 +1,57 @@
+.signUp-main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+.SignUp-head {
+  font-size: 50px;
+}
+.signUp-center-container {
+  position: absolute;
+  display: flex;
+  gap: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+.singUp-left-part {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  padding-left: 40px;
+}
+.signUp-form {
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+  background-color: rgb(255, 255, 255);
+}
+
+.SignUp-image {
+  max-width: 700px;
+  height: 600px;
+  border-top-right-radius: 19px;
+  border-bottom-right-radius: 19px;
+}
+
+.SignUpbutton {
+  border-radius: 20px;
+  padding: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+  width: 360px;
+  height: 40px;
+  background-color: black;
+  font-size: 16px;
+  color: white;
+}
+
+.SignUpbutton:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,6 @@
+.full-Background {
+  background: linear-gradient(90deg, rgb(82, 79, 79), rgb(0, 0, 0));
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
